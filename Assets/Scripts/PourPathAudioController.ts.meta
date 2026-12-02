@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/89f92c97-e1e8-43db-950a-d839061230fc>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5c9b7be5-91b8-4b1b-bb0a-1abf10b06fca
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5c9b7be5-91b8-4b1b-bb0a-1abf10b06fca
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ed06c363-d274-4edb-8e88-14ad4337d04a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ed06c363-d274-4edb-8e88-14ad4337d04a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 919d1575-d7a7-4136-bfad-76e68a7c6ad9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    volume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - volume: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input float volume = 1

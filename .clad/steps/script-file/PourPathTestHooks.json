@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/PourPathTestHooks.ts", "role": "Deterministic hook surface (global.pourPathHooks + public methods) for LEAF", "inputs": [{"name": "main", "type": "PourPathMain"}], "exports": ["PourPathTestHooks"], "concerns": "none"}

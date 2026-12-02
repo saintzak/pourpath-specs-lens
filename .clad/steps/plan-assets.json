@@ -1,0 +1,42 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Signed out (is_authorized=false): AI-generated models, images, and RSG tokens are unavailable until sign-in; all meshes use the code-authored MeshBuilder backend (backend_reason signed_out).",
+    "No music entry: PourPath is a utility/overlay coach, not game-like or ambient.",
+    "Weight readout, phase label, Slow cue, and Done card are UI text elements, not meshes."
+  ],
+  "retries": 0,
+  "tier": "interactive",
+  "theme": {
+    "style": "realistic, clean, matte",
+    "palette": "warm white, soft cream, light grey, pale ceramic white, light amber accents",
+    "mood": "calm, neutral"
+  },
+  "assets": [
+    { "type": "mesh", "name": "Counter", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A thin rectangular countertop slab with softly rounded edges, light grey matte stone surface, seen mostly from above; plain and uncluttered", "animate": "no", "rest": "flat_on_surface", "target_size_cm": { "x": 34, "y": 1.5, "z": 24 } },
+    { "type": "mesh", "name": "Scale", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A compact square kitchen scale with a low body, light cream matte finish, slightly raised flat weighing platform on top and a small blank display strip on the front edge", "animate": "no", "rest": "upright", "target_size_cm": { "x": 16, "y": 2.5, "z": 16 } },
+    { "type": "mesh", "name": "Dripper", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A pour-over coffee dripper in pale ceramic white, wide conical cup with a round rim about 12 cm across tapering to a small narrow base, a small side handle and shallow ridges inside", "animate": "no", "rest": "upright", "target_size_cm": { "x": 12, "y": 10, "z": 14 } },
+    { "type": "mesh", "name": "Kettle", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A gooseneck pour-over kettle about 20 cm tall, light satin steel and warm white, rounded cylindrical body, long curved thin spout on one side, arched handle on the other, small lid knob", "animate": "no", "rest": "upright", "target_size_cm": { "x": 22, "y": 20, "z": 10 } },
+    { "type": "mesh", "name": "PourRing", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A flat thin glowing spiral line lying face-up, winding outward from the center to a 12 cm circle, a 4 mm wide ribbon of warm white, open between turns", "animate": "no", "rest": "flat_on_surface", "target_size_cm": { "x": 12, "y": 0.2, "z": 12 } },
+    { "type": "mesh", "name": "PaceDot", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A small bright warm white sphere that reads as a glowing marker dot, smooth and evenly round", "animate": "no", "rest": "flat_on_surface", "target_size_cm": { "x": 0.8, "y": 0.8, "z": 0.8 } },
+    { "type": "mesh", "name": "TimeArc", "backend": "mesh-builder", "backend_reason": "signed_out", "description": "A flat thin half-circle arc lying face-up, a 4 mm wide pale ribbon curving over 180 degrees, about 8 cm wide, opening toward the user", "animate": "no", "rest": "flat_on_surface", "target_size_cm": { "x": 8, "y": 0.2, "z": 4 } },
+    { "type": "sfx", "name": "ButtonClick", "description": "short soft crisp UI click for button pinch" },
+    { "type": "sfx", "name": "SlowCue", "description": "gentle low two-note warning blip, soft and brief, signaling pour too fast" },
+    { "type": "sfx", "name": "DoneChime", "description": "soft pleasant rising two-tone chime, about 1 second, brew complete" },
+    { "type": "icon", "name": "play_arrow", "description": "Start button icon" },
+    { "type": "icon", "name": "fast_forward", "description": "Demo speed button icon" },
+    { "type": "icon", "name": "visibility", "description": "Show me button icon" },
+    { "type": "icon", "name": "check_circle", "description": "Done card icon" },
+    { "type": "ui", "name": "PourPathUI", "description": "Light-colored overlay UI: control buttons next to kettle, weight readout above dripper rim, phase label, Slow cue, Done card", "elements": [
+      { "element": "button", "name": "startButton", "description": "Large capsule Start button with play icon", "labels": ["Start"], "container": "frame" },
+      { "element": "button", "name": "demoSpeedButton", "description": "Capsule toggle Demo speed button with fast-forward icon, shows active state", "labels": ["Demo speed x3"], "container": "frame" },
+      { "element": "button", "name": "showMeButton", "description": "Capsule Show me button with eye icon", "labels": ["Show me"], "container": "frame" },
+      { "element": "hud-panel", "name": "weightReadout", "description": "Floating readout: current grams large, target grams small; light text, about 2.5 cm tall", "labels": ["300 g", "/ 300 g"], "container": "none" },
+      { "element": "hud-panel", "name": "phaseLabel", "description": "Small label with phase name and time left", "labels": ["Pour 3", "2:10"], "container": "none" },
+      { "element": "hud-panel", "name": "slowCue", "description": "Amber word 'Slow' shown near the ring, fades after 2 seconds, starts hidden", "labels": ["Slow"], "container": "none" },
+      { "element": "dialog", "name": "doneCard", "description": "Small Done card with check icon, total time and final grams, recedes after about 4 seconds, starts hidden", "labels": ["Done", "Total 3:00", "Final 300 g"], "container": "frame" }
+    ]}
+  ]
+}

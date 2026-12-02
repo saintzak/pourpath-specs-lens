@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/056ba64b-b709-4c45-aabc-5c34796b73e5>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 479b0974-2c67-451d-b85e-67f21f48e370
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 479b0974-2c67-451d-b85e-67f21f48e370
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 89761455-c437-4150-812d-6ab02e3d395f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/89761455-c437-4150-812d-6ab02e3d395f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1f4a7b9e-5a51-4364-a3b6-1efc303a571c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    behindHoldS: false
+    behindMarginG: false
+    debugColliders: false
+    demoSpeedMultiplier: false
+    doneCardSeconds: false
+    kettle: false
+    manualClock: false
+    maxFlowGps: false
+    rampSeconds: false
+    ring: false
+    slowCueSeconds: false
+    tooFastHoldS: false
+    tooFastMarginG: false
+    ui: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - debugColliders: false
+      manualClock: false
+      ui: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      kettle: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      ring: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      tooFastMarginG: !<float> 5.000000
+      tooFastHoldS: !<float> 1.000000
+      behindMarginG: !<float> 8.000000
+      behindHoldS: 1.500000
+      slowCueSeconds: !<float> 2.000000
+      doneCardSeconds: !<float> 4.000000
+      maxFlowGps: !<float> 8.000000
+      rampSeconds: !<float> 2.000000
+      demoSpeedMultiplier: !<float> 3.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input bool debugColliders
+    - // @input bool manualClock
+    - // @input AssignableType_1 ui
+    - // @input AssignableType_2 kettle
+    - // @input AssignableType_3 ring
+    - // @input AssignableType_4 audio
+    - // @input float tooFastMarginG = 5
+    - // @input float tooFastHoldS = 1
+    - // @input float behindMarginG = 8
+    - // @input float behindHoldS = 1.5
+    - // @input float slowCueSeconds = 2
+    - // @input float doneCardSeconds = 4
+    - // @input float maxFlowGps = 8
+    - // @input float rampSeconds = 2
+    - // @input float demoSpeedMultiplier = 3

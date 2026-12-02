@@ -1,0 +1,78 @@
+{
+  "step": "scripts",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Verify tool: 0 errors, 2 warns. PourPathTestHooks has a sibling @input (main) but no OnStartEvent: intentional, it only registers global.pourPathHooks closures in onAwake and dereferences main lazily at call time. PourPathUI.ts 419 lines is ui-owned.",
+    "UI signatures diffed against .clad/steps/ui.json: all 12 methods and 3 events match plan.ui_api; no drift.",
+    "Mesh payload cross-check: aabb_cm match plan target sizes (Dripper z 14.1). No setLocalScale used anywhere. All meshes animation_available=false and no animation calls exist.",
+    "PourPathRingController spiral constants (3 turns, r 0.4..5.8 cm, handedness) are assumptions not verified against the generated PourRing mesh; bootstrap/preview check should confirm the dot rides the line.",
+    "PourPathKettleController creates the KettleHit child (box collider at hitCenterCm + Interactable) in code; bootstrap only needs the host root, kettleVisual child and script. Interactable subscriptions run in its OnStartEvent.",
+    "PourPathAudioController creates its three AudioComponents in code (LowLatency), so no audio_components needed from bootstrap.",
+    "Vec/colour @input defaults (hitSizeCm, hitCenterCm, warmWhiteColor, amberColor) are literals but are listed in explicit_defaults for safety.",
+    "Not run in preview: only TypeScript compile verified; runtime lifecycle unverified."
+  ],
+  "retries": 0,
+  "recompile_status": "ok",
+  "lifecycle_gate": "passed",
+  "aabb_applied": true,
+  "animation_gated": [],
+  "fanout": {"files_total": 10, "files_delegated": 7, "spawn_messages": 1, "inline_files": ["PourPathRecipe.ts", "PourPathSceneContracts.ts", "PourPathMain.ts"]},
+  "scripts": [
+    {"path": "Assets/Scripts/PourPathRecipe.ts", "role": "pure recipe data (no component)", "inputs": []},
+    {"path": "Assets/Scripts/PourPathPace.ts", "role": "pure pace policy (no component)", "inputs": []},
+    {"path": "Assets/Scripts/PourPathSim.ts", "role": "pure brew sim (no component)", "inputs": []},
+    {"path": "Assets/Scripts/PourPathAutopilot.ts", "role": "pure autopilot flow (no component)", "inputs": []},
+    {"path": "Assets/Scripts/PourPathSceneContracts.ts", "role": "shared types and ref validation (no component)", "inputs": []},
+    {"path": "Assets/Scripts/PourPathMain.ts", "role": "entry", "inputs": [
+      {"name": "debugColliders", "type": "boolean"}, {"name": "manualClock", "type": "boolean"},
+      {"name": "ui", "type": "PourPathUI"}, {"name": "kettle", "type": "PourPathKettleController"},
+      {"name": "ring", "type": "PourPathRingController"}, {"name": "audio", "type": "PourPathAudioController"},
+      {"name": "tooFastMarginG", "type": "number"}, {"name": "tooFastHoldS", "type": "number"},
+      {"name": "behindMarginG", "type": "number"}, {"name": "behindHoldS", "type": "number"},
+      {"name": "slowCueSeconds", "type": "number"}, {"name": "doneCardSeconds", "type": "number"},
+      {"name": "maxFlowGps", "type": "number"}, {"name": "rampSeconds", "type": "number"},
+      {"name": "demoSpeedMultiplier", "type": "number"}]},
+    {"path": "Assets/Scripts/PourPathKettleController.ts", "role": "controller", "inputs": [
+      {"name": "kettleVisual", "type": "SceneObject"}, {"name": "maxTiltDeg", "type": "number"},
+      {"name": "hoverScale", "type": "number"}, {"name": "hitSizeCm", "type": "vec3"},
+      {"name": "hitCenterCm", "type": "vec3"}, {"name": "debugColliders", "type": "boolean"}]},
+    {"path": "Assets/Scripts/PourPathRingController.ts", "role": "controller", "inputs": [
+      {"name": "ringRoot", "type": "SceneObject"}, {"name": "dotRoot", "type": "SceneObject"},
+      {"name": "arcRoot", "type": "SceneObject"}, {"name": "warmWhiteColor", "type": "vec4"},
+      {"name": "amberColor", "type": "vec4"}, {"name": "dimAlpha", "type": "number"},
+      {"name": "pulseHz", "type": "number"}]},
+    {"path": "Assets/Scripts/PourPathAudioController.ts", "role": "audio", "inputs": [{"name": "volume", "type": "number"}]},
+    {"path": "Assets/Scripts/PourPathTestHooks.ts", "role": "test hooks (global.pourPathHooks)", "inputs": [{"name": "main", "type": "PourPathMain"}]}
+  ],
+  "wiring_manifest": {
+    "attach": [
+      {"script": "PourPathMain", "to": "PourPathMain (new child of scene root, create_child, placed ABOVE UI/controllers is not required)", "create_child": "PourPathMain"},
+      {"script": "PourPathKettleController", "to": "Kettle root (KettleRoot at world 13,-14.5,-60)"},
+      {"script": "PourPathRingController", "to": "new child 'PourPathRing' (create_child) of scene root", "create_child": "PourPathRing"},
+      {"script": "PourPathAudioController", "to": "new child 'PourPathAudio' (create_child)", "create_child": "PourPathAudio"},
+      {"script": "PourPathTestHooks", "to": "PourPathMain object (same host)"}
+    ],
+    "audio_components": [],
+    "wires": [
+      {"script": "PourPathMain", "input": "ui", "target": "PourPathUI ScriptComponent (from bootstrap-ui)"},
+      {"script": "PourPathMain", "input": "kettle", "target": "PourPathKettleController on Kettle root"},
+      {"script": "PourPathMain", "input": "ring", "target": "PourPathRingController host"},
+      {"script": "PourPathMain", "input": "audio", "target": "PourPathAudioController host"},
+      {"script": "PourPathKettleController", "input": "kettleVisual", "target": "child SceneObject under Kettle root holding the Kettle.glb instance"},
+      {"script": "PourPathRingController", "input": "ringRoot", "target": "PourRing mesh SceneObject"},
+      {"script": "PourPathRingController", "input": "dotRoot", "target": "PaceDot mesh SceneObject (parent must be ring-centre aligned)"},
+      {"script": "PourPathRingController", "input": "arcRoot", "target": "TimeArc mesh SceneObject"},
+      {"script": "PourPathTestHooks", "input": "main", "target": "PourPathMain ScriptComponent"}
+    ],
+    "explicit_defaults": [
+      {"script": "PourPathKettleController", "input": "hitSizeCm", "value": [22, 20, 10]},
+      {"script": "PourPathKettleController", "input": "hitCenterCm", "value": [-0.9, 10, 0]},
+      {"script": "PourPathRingController", "input": "warmWhiteColor", "value": [1.0, 0.96, 0.88, 1.0]},
+      {"script": "PourPathRingController", "input": "amberColor", "value": [1.0, 0.62, 0.12, 1.0]},
+      {"script": "PourPathMain", "input": "maxFlowGps", "value": 8},
+      {"script": "PourPathMain", "input": "rampSeconds", "value": 2},
+      {"script": "PourPathMain", "input": "demoSpeedMultiplier", "value": 3}
+    ]
+  }
+}

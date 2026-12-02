@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/PourPathSim.ts", "role": "Pure brew-session simulation: state machine, clock, grams, flow, pace results, derived snapshot", "inputs": [], "exports": ["SimState", "SimConfig", "DEFAULT_SIM_CONFIG", "SimSnapshot", "PourPathSim"], "concerns": "none"}

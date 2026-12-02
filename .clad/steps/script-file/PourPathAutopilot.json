@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/PourPathAutopilot.ts", "role": "Pure autopilot flow policy: desiredFlow(clock, grams, maxFlowGps) tracking the recipe curve", "inputs": [], "exports": ["desiredFlow"], "concerns": "none"}

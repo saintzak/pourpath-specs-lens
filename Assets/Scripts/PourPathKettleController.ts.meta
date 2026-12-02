@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/a2750183-568f-49a1-af55-a2b4b733cb48>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b815bf36-4f98-48c3-8603-5eb0342b67d1
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b815bf36-4f98-48c3-8603-5eb0342b67d1
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c7441e60-5724-415b-93c9-c0ca55f4ab08
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c7441e60-5724-415b-93c9-c0ca55f4ab08>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 007f0c09-a2e7-457b-b181-4f203d760c1e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    debugColliders: false
+    hitCenterCm: false
+    hitSizeCm: false
+    hoverScale: false
+    kettleVisual: false
+    maxTiltDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - kettleVisual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      maxTiltDeg: !<float> 28.000000
+      hoverScale: 1.050000
+      hitSizeCm: !<Vec3> {x: 22.000000, y: 20.000000, z: 10.000000}
+      hitCenterCm: !<Vec3> {x: -0.900000, y: 10.000000, z: 0.000000}
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject kettleVisual
+    - // @input float maxTiltDeg = 28
+    - // @input float hoverScale = 1.05
+    - "// @input vec3 hitSizeCm = {22,20,10}"
+    - "// @input vec3 hitCenterCm = {-0.9,10,0}"
+    - // @input bool debugColliders

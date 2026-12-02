@@ -1,0 +1,26 @@
+{
+  "step": "skeleton",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Plan carried no explicit scene-root contract names; chose PourPathRoot with child groups Virtual_Stage (Counter, Scale, Dripper, Kettle stand-ins) and PourGuide (PourRing, PaceDot, TimeArc). Group roots sit at origin, so local pose equals world pose. bootstrap must reuse these names.",
+    "Apply 1 created all roots and wrappers, but the _prefab children failed with 'Prefab not found' for the @asset:GeneratedMeshes path form. Apply 2 with @id refs created only 1 of 7 children (applied: 1). The other 6 mesh children were instantiated through ExecuteEditorCode instantiatePrefab. Apply count is 2 as budgeted; the editor-code fallback was used for the remainder. For later steps, reference these prefabs by @id or instantiate via the Editor API.",
+    "Every wrapper has scale 1 and every mesh child carries the sole x100 import scale, as the skill requires.",
+    "Yaw 180 on Virtual_Scale so its display strip (stamped at -Z) faces the user at +Z, and on TimeArc so its open side faces +Z toward the user (plan: opens toward user). The mesh note said open side is -Z 'user side', but the user is at the +Z side of the scene. Remove the yaw if the opposite is intended.",
+    "Wrapper positions are the grounded mesh origin (min-Y = 0), so plan y values are base heights. Kettle wrapper x=13.9 so its bbox centre (origin offset -0.9) lands at the plan x=13. TimeArc wrapper z=-56 puts its bbox centre at the plan z=-58 (after yaw its bbox runs z -56..-60). PaceDot wrapper y=-1.8 is the ring top, and the dot centre sits 0.4 cm above that.",
+    "Runtime-scene queries were blocked by TypeScript errors in Assets/Scripts/PourPathUI.ts (Event and PublicApi not found, 6 errors, owned by the concurrent ui step). Authored transforms were verified through the Editor API and visually through one capture. GetBoundingBox was not used. Project not saved, per instruction."
+  ],
+  "retries": 0,
+  "applies_used": 2,
+  "created_roots": ["PourPathRoot", "Virtual_Stage", "PourGuide"],
+  "instantiated": [
+    {"mesh": "Counter", "object_name": "Virtual_Counter", "parent": "Virtual_Stage", "mesh_child": "Virtual_CounterMesh", "position_cm": {"x": 0, "y": -16, "z": -66}, "rotation_deg": {"x": 0, "y": 0, "z": 0}, "count": 1},
+    {"mesh": "Scale", "object_name": "Virtual_Scale", "parent": "Virtual_Stage", "mesh_child": "Virtual_ScaleMesh", "position_cm": {"x": -7, "y": -14.5, "z": -70}, "rotation_deg": {"x": 0, "y": 180, "z": 0}, "count": 1},
+    {"mesh": "Dripper", "object_name": "Virtual_Dripper", "parent": "Virtual_Stage", "mesh_child": "Virtual_DripperMesh", "position_cm": {"x": -7, "y": -12, "z": -70}, "rotation_deg": {"x": 0, "y": 0, "z": 0}, "count": 1},
+    {"mesh": "Kettle", "object_name": "Virtual_Kettle", "parent": "Virtual_Stage", "mesh_child": "Virtual_KettleMesh", "position_cm": {"x": 13.9, "y": -14.5, "z": -60}, "rotation_deg": {"x": 0, "y": 0, "z": 0}, "count": 1},
+    {"mesh": "PourRing", "object_name": "PourRing", "parent": "PourGuide", "mesh_child": "PourRingMesh", "position_cm": {"x": -7, "y": -2, "z": -70}, "rotation_deg": {"x": 0, "y": 0, "z": 0}, "count": 1},
+    {"mesh": "PaceDot", "object_name": "PaceDot", "parent": "PourGuide", "mesh_child": "PaceDotMesh", "position_cm": {"x": -7, "y": -1.8, "z": -70}, "rotation_deg": {"x": 0, "y": 0, "z": 0}, "count": 1},
+    {"mesh": "TimeArc", "object_name": "TimeArc", "parent": "PourGuide", "mesh_child": "TimeArcMesh", "position_cm": {"x": -7, "y": -14.5, "z": -56}, "rotation_deg": {"x": 0, "y": 180, "z": 0}, "count": 1}
+  ],
+  "visible_confirmed": true
+}

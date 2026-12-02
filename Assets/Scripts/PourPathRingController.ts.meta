@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/8c015c1c-8670-4891-b6ea-18169df5e25b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 17eba51b-1bee-4d98-a68d-f982a39b7e18
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 17eba51b-1bee-4d98-a68d-f982a39b7e18
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bd21189b-12f2-4b51-8e63-b72f658cffaa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bd21189b-12f2-4b51-8e63-b72f658cffaa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 304948d8-8781-430b-9e92-a73a4576d0c7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    amberColor: false
+    arcRoot: false
+    dimAlpha: false
+    dotRoot: false
+    pulseHz: false
+    ringRoot: false
+    warmWhiteColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - ringRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dotRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      arcRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      warmWhiteColor: !<Vec4> {x: 1.000000, y: 0.960000, z: 0.880000, w: 1.000000}
+      amberColor: !<Vec4> {x: 1.000000, y: 0.620000, z: 0.120000, w: 1.000000}
+      dimAlpha: 0.250000
+      pulseHz: 1.200000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject ringRoot
+    - // @input SceneObject dotRoot
+    - // @input SceneObject arcRoot
+    - "// @input vec4 warmWhiteColor = {1,0.86,0.45,1}"
+    - "// @input vec4 amberColor = {1,0.305,0.013,1}"
+    - // @input float dimAlpha = 0.25
+    - // @input float pulseHz = 1.2

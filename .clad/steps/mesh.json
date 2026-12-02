@@ -1,0 +1,23 @@
+{
+  "step": "mesh",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "is_authorized=false: SPECS/FAST3D not used. Meshes authored in code (Node generator, procedural lathe/sweep/slab geometry, per-part PBR base colors, light matte palette) and written as GLBs, overwriting the proxy placeholders; backend=code, backend_reason=signed_out.",
+    "No Blender and no placed scene instances yet: no render-based verification or verifier fan-out. Verified deterministically (exact AABB via analyze_glb, shape heuristic, outward-winding volume check, canonical stamp). Visual check by the caller after skeleton placement is advised.",
+    "Front convention: all meshes are stamped forward_axis -Z with no yaw baked (authored directly in that frame). Scale display strip is on -Z, Dripper handle on +Z, Kettle spout toward -X and handle +X, TimeArc dome toward +Z and open side toward -Z (the user side), so apply the same wrapper yaw the skeleton uses for -Z-front meshes.",
+    "Dripper z extent is 14.1 cm (handle tube overshoot, target 14); others match target within 0.1 cm.",
+    "PaceDot is grounded (min-Y=0, centre at y=0.4 cm) per rest=flat_on_surface; offset by +0.4 cm when riding the ring."
+  ],
+  "retries": 0,
+  "meshes": [
+    {"name":"Counter","path":"Assets/GeneratedMeshes/Counter.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[34,1.5,24],"aabb_center_offset_cm":[0,0.8,0],"aabb_min_cm":[-17,0,-12],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"Scale","path":"Assets/GeneratedMeshes/Scale.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[16,2.5,16],"aabb_center_offset_cm":[0,1.3,0],"aabb_min_cm":[-8,0,-8],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"Dripper","path":"Assets/GeneratedMeshes/Dripper.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[12,10,14.1],"aabb_center_offset_cm":[0,5,1.0],"aabb_min_cm":[-6,0,-6.0],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"Kettle","path":"Assets/GeneratedMeshes/Kettle.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[22,20,10],"aabb_center_offset_cm":[-0.9,10,0],"aabb_min_cm":[-11.9,0,-5],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"PourRing","path":"Assets/GeneratedMeshes/PourRing.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[12,0.2,12],"aabb_center_offset_cm":[0,0.1,0],"aabb_min_cm":[-6,0,-6],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"PaceDot","path":"Assets/GeneratedMeshes/PaceDot.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[0.8,0.8,0.8],"aabb_center_offset_cm":[0,0.4,0],"aabb_min_cm":[-0.4,0,-0.4],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false},
+    {"name":"TimeArc","path":"Assets/GeneratedMeshes/TimeArc.glb","status":"ok","backend":"code","backend_reason":"signed_out","aabb_cm":[8,0.2,4],"aabb_center_offset_cm":[0,0.1,2],"aabb_min_cm":[-4,0,0],"forward_axis":"-Z","upright":true,"completeness":"verified","grounded":true,"normalized":false,"animation_available":false}
+  ],
+  "rebind": {"performed": false, "reason": "Fresh scene query found zero placed instances of any mesh name (skeleton had not placed them). Real GLBs are imported as ObjectPrefabs; skeleton/later steps instantiate from them directly, so no stale proxy instances exist.", "instances": []}
+}

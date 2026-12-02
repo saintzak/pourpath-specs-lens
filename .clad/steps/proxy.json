@@ -1,0 +1,19 @@
+{
+  "step": "proxy",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "plan-assets reports backend mesh-builder (signed_out) for all meshes; proxies written as declared stand-ins per the orchestrator's instruction, replaced by the mesh step.",
+    "python3 resolved to a Windows Store stub; used python (3.14) to run gen-proxy-glb.py."
+  ],
+  "retries": 0,
+  "proxies": [
+    {"name":"Counter","path":"Assets/GeneratedMeshes/Counter.glb","status":"ok","primitive":"box","target_size_cm":{"x":34,"y":1.5,"z":24},"aabb_cm":[34,1.5,24],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"Scale","path":"Assets/GeneratedMeshes/Scale.glb","status":"ok","primitive":"box","target_size_cm":{"x":16,"y":2.5,"z":16},"aabb_cm":[16,2.5,16],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"Dripper","path":"Assets/GeneratedMeshes/Dripper.glb","status":"ok","primitive":"cylinder","target_size_cm":{"x":12,"y":10,"z":14},"aabb_cm":[12,10,14],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"Kettle","path":"Assets/GeneratedMeshes/Kettle.glb","status":"ok","primitive":"cylinder","target_size_cm":{"x":22,"y":20,"z":10},"aabb_cm":[22,20,10],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"PourRing","path":"Assets/GeneratedMeshes/PourRing.glb","status":"ok","primitive":"plane","target_size_cm":{"x":12,"y":0.2,"z":12},"aabb_cm":[12,0.2,12],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"PaceDot","path":"Assets/GeneratedMeshes/PaceDot.glb","status":"ok","primitive":"sphere","target_size_cm":{"x":0.8,"y":0.8,"z":0.8},"aabb_cm":[0.8,0.8,0.8],"grounded":true,"replaced_by_step":"mesh"},
+    {"name":"TimeArc","path":"Assets/GeneratedMeshes/TimeArc.glb","status":"ok","primitive":"plane","target_size_cm":{"x":8,"y":0.2,"z":4},"aabb_cm":[8,0.2,4],"grounded":true,"replaced_by_step":"mesh"}
+  ]
+}

@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/PourPathPace.ts", "role": "Pure pace policy: too-fast Slow cue latch and behind pulse timers", "inputs": [], "exports": ["PaceConfig", "DEFAULT_PACE_CONFIG", "PaceResult", "PacePolicy"], "concerns": "none"}

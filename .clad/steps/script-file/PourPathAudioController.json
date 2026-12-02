@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/PourPathAudioController.ts", "role": "Owns click/slow/done feedback SFX via three LowLatency child AudioComponents; exposes playClick/playSlow/playDone", "inputs": [{"name": "volume", "type": "number"}], "exports": ["PourPathAudioController"], "concerns": "none"}

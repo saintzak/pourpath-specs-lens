@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/fc649882-fb92-466b-9aa4-251673d78994>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9a98167e-bf51-4743-bedc-f60a17acc77f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9a98167e-bf51-4743-bedc-f60a17acc77f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f587d268-6dfa-42e9-9a56-69faef3bd80f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f587d268-6dfa-42e9-9a56-69faef3bd80f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b0a7325d-0af4-4acb-9c00-ce4bcc818882
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    demoSpeedButtonRoot: false
+    doneCardRoot: false
+    doneIcon: false
+    phaseLabelRoot: false
+    playIcon: false
+    showMeButtonRoot: false
+    showMeIcon: false
+    slowCueRoot: false
+    startButtonRoot: false
+    weightReadoutRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - startButtonRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      demoSpeedButtonRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      showMeButtonRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      weightReadoutRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      phaseLabelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      slowCueRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      doneCardRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      playIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      showMeIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      doneIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject startButtonRoot
+    - // @input SceneObject demoSpeedButtonRoot
+    - // @input SceneObject showMeButtonRoot
+    - // @input SceneObject weightReadoutRoot
+    - // @input SceneObject phaseLabelRoot
+    - // @input SceneObject slowCueRoot
+    - // @input SceneObject doneCardRoot
+    - // @input Asset.Texture playIcon
+    - // @input Asset.Texture showMeIcon
+    - // @input Asset.Texture doneIcon

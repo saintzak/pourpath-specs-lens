@@ -1,0 +1,418 @@
+- !<AssetImportMetadata/146a6e51-1f47-49ff-833a-27c3b78e05a8>
+  ImportedAssetIds:
+    .hidden/arcFill: !<reference> 63353dbf-b7d2-49cd-9c2e-0add993f2ae6
+    0126ec6241b2aba7: !<reference> 7660d10e-8bd1-477c-90c5-a629fc293791
+    033ddc3904700775: !<reference> 0c9c29bf-3c21-4a7a-8d93-c4bd98875c73
+    03dc10cad51541db: !<reference> 17fe72a9-c981-4ab0-83d3-c7c74545497c
+    05ca20bd8340d481: !<reference> 76b175e3-fe36-4ea7-8e69-c857e07529fc
+    05e0e8eaaf886090: !<reference> 4fb5f2cf-5063-485c-bc9c-f05823129ef4
+    0656eb69e939e696: !<reference> 2910e0ca-42bb-4b02-8d13-9b02cd9698eb
+    08a49929d783e5cd: !<reference> 08e555a4-400b-4104-964a-c9ad295f74b1
+    08dd2b31324d62d0: !<reference> 54e2dbdf-8393-46bd-8dd4-886ac399f7a0
+    094a6a1218460f62: !<reference> 362c7353-8ffe-4ffd-a849-3e013f4b98de
+    0a753fa56c610f2f: !<reference> 0e856dbe-8848-452d-b0c9-6e960778ac1f
+    0a958d82518b6289: !<reference> 3a384b7e-57b4-4d3d-9165-1a93555b324d
+    0cfe3e03ded4a2ca: !<reference> c60d76ac-045e-4552-b80c-9afcf74d5b7e
+    0de1e9ff1973ae5b: !<reference> b7cea31e-e553-4007-ab1b-dedfefb77910
+    0f4864d49a92bc74: !<reference> 146340ef-6e6b-406c-ae98-c1dfe0010659
+    0f8548588fb31794: !<reference> 848c5a08-71fb-4245-9c19-e978fa2f3e10
+    103c03232310ada3: !<reference> eae216e9-7ddb-40c7-86f9-73ab1d4d9e05
+    1199b08540566f7f: !<reference> 1358682b-e8f8-46be-a7a2-f4db17852658
+    13ec727220ee78d8: !<reference> a9e70901-c4d5-4edc-bc92-019c0a40dfcb
+    17d75d957a4385ba: !<reference> 0383e79f-af6b-408f-b04b-8c8b9fc9bb1a
+    18f69818ccf58f58: !<reference> 0d2a1c85-ac80-470b-bf8d-3be22b064d6e
+    1935f4cdd78cfdff: !<reference> 2868f3df-efd9-481b-b614-9b43a3702b99
+    19dce677a4b7b704: !<reference> 17ae1c38-e55f-4367-b42d-10c397340ed6
+    1cf200130c4e32cc: !<reference> 8f8c5845-61c5-43a6-8171-ffc64afa164f
+    1df4d21bcc45cb7d: !<reference> 96c6dd19-c6bb-4128-8ba5-b10eacb6d093
+    2070ca204ab46b3b: !<reference> 3f38384a-c6c6-465f-a15f-b251a665ce2c
+    214b74ed7724ebd5: !<reference> 08b1b7eb-c3ab-4612-9a44-241d5c05422c
+    217bd6220436f6a6: !<reference> e896039a-8f4d-4179-8d84-aea8c04fbfb6
+    236cec61cfa8c02c: !<reference> bdcd127b-e4f4-4a88-a9f1-4e78c1519cd2
+    236cf5f987dcbaae: !<reference> 51045eee-c152-44f6-a472-ec3d591b8cc9
+    249b29b18b823aa2: !<reference> e9aad290-9046-4a92-a44d-f3d2142238c7
+    24d209c39c313b64: !<reference> ff13578e-9ecf-4b8c-949c-7541a5331fd9
+    251e6e45921be9eb: !<reference> b08916ef-3900-43cf-ade3-6253a8b089fc
+    25498d53b02b8c74: !<reference> 3776e4df-4507-4195-b5a3-e918f7db2fb1
+    26ba073d67b9d0dd: !<reference> 73b53796-a5c1-40f2-b382-8bd0417c5f22
+    289e29e282a7e289: !<reference> c098a3c2-238c-4eb8-b5f2-f857ffc3cf6e
+    28d70bd43cfa8415: !<reference> 29a21ef1-be9c-4664-8655-ac5a17456d57
+    296681c1325cdf80: !<reference> db80c796-2e09-4cd5-b322-05af5ae03821
+    2b1ecf30be134d9d: !<reference> 3cdcf46b-0207-4618-8589-56e68220ad8e
+    2c1419760125f36b: !<reference> 18bb6d38-61fd-4add-93df-513844b758bf
+    2d55011fa61d238b: !<reference> 16cd3bd9-615e-43e0-985c-2c5b9ecffa09
+    2dfb5e42bda57de4: !<reference> ab58f254-109f-4ff6-93db-55d082a68e46
+    2f3991091c2b4673: !<reference> 66ec7fa3-70f2-4730-b8e2-b842dbab17e2
+    2f9c33db4db9acaa: !<reference> c08973f7-d477-4cac-a2f8-0ef2f1f70980
+    2fa47774236f4e25: !<reference> 69833c8f-c997-4996-bbff-d5a20968ed75
+    2fc79989c09a83a1: !<reference> 3d01009f-67af-47c1-8711-40e6905e584b
+    30131e4fa5e41f36: !<reference> 2ddd1c4a-fb6a-4121-9be9-012b3d211511
+    30aa80c5e4ed0f08: !<reference> 68df90ae-cfb5-4e06-bdbf-dbd9a01cd0e0
+    35c0cb941066c944: !<reference> 13607596-9888-495f-9bd4-31667bc3ee30
+    366785344c1819f4: !<reference> a65cdff8-be5c-4b13-98ec-cc79b8ba0bd8
+    36f5588957c364bf: !<reference> 0d40e035-d7b9-49d7-95fa-a40a6fe7d2b5
+    371f6398095afa6f: !<reference> cf1c2678-d04e-449f-9f29-bec56e326073
+    38fb97ca9a8067a1: !<reference> 91a6f0e2-f329-4cfa-aae7-20f2bb0b073a
+    39a6e3e6ea5c0947: !<reference> ed1097cc-a797-4072-8915-0fca7baee138
+    3b06026f0ea9f30e: !<reference> 847bf9ea-f523-44f3-ac2d-2bf526279852
+    3df7b7d1935b6aad: !<reference> 370f3cd7-b43b-41c7-8eb6-da57c65814bd
+    3ef507d7724a0e40: !<reference> 47f0bd5c-e9f7-457b-8207-ac852c5b7563
+    42af86a2cb16ef4e: !<reference> 7aaf41a5-dcea-49c2-ab29-bf7694f08e3c
+    42e45778bae5f264: !<reference> c73622d9-f8b4-4e4b-b22b-9835847a7e58
+    45271f6154e07585: !<reference> d5a264ea-4cb5-4b04-b408-09a96f05d29e
+    458c92c58caf15a9: !<reference> fe28922c-8ff2-43ae-b975-bc2f018c1c6c
+    46103867918543ee: !<reference> 9d4ee45b-41cd-4b3b-8570-ad004f2afa7e
+    492eaad63ec20b23: !<reference> b489cfa0-15a1-485f-8470-baf8b2cf8f4b
+    493537006a93a035: !<reference> cd9cd273-b85f-4a75-a4a2-e45c7e709041
+    49cea74c7f36ddfa: !<reference> c305fd06-1348-4d7f-b7f3-ae7472924b92
+    4e6b9295dfc70bc9: !<reference> c5ab372b-1cda-4577-b712-30df64cd3e35
+    4f3e54b7ec55c7f5: !<reference> 4d5d386f-d222-4fbb-83ae-067ea5a8a92a
+    50e25a0c5cbb8ba2: !<reference> 873637ba-cee8-433b-9514-15096aff5fd2
+    52a7fbf05a25f697: !<reference> c076284f-29f7-4f81-9288-f5fb4d4a87e3
+    52a9ddbd086dd105: !<reference> e3d6eb80-1e00-468b-b9ee-a60e5743eba0
+    534ac640cc5940f3: !<reference> ddba9d6d-c3e9-41a1-ae9c-8d195eb5e477
+    55c709b2784c39de: !<reference> fc719e96-2d2b-4e3c-992e-c9a487a37456
+    56c7254985e55536: !<reference> a21e875e-d939-4c1b-b1f4-651748db9cdc
+    573d09ecfa5b298d: !<reference> 2ab7cfdd-ff53-4f1d-9bc4-4e77f0f42f33
+    57657a5490f2e17c: !<reference> 92f9ef70-63e6-4306-b799-94c9ce8ccdd7
+    579f732e4c71b8ba: !<reference> 14dec40c-e4de-4006-96db-611f62574780
+    585703c4f3e4a6e9: !<reference> 4411ed4b-61f8-4ee4-9277-d905cf70ed2d
+    5a235449da453df1: !<reference> 1278b5d7-20d1-40d9-8369-1de0ad682105
+    5bf39432a0186db8: !<reference> 9d786fc9-3a05-4573-9d0c-2b87d3bd570c
+    5cda931ee2f6e693: !<reference> f5e301ac-1065-4003-8119-e4f8bd8c4930
+    5d2006d75045ccb5: !<reference> ecbeeb1a-e4c6-476c-a60c-55c742290006
+    5d76dbeea1b7960a: !<reference> 23377010-3d30-4998-9d5d-4e48c9c3013f
+    5e2fe6f64b49bff1: !<reference> 1cb6e0d7-655d-4055-8e4c-b649fb1246f5
+    5f14016f49a06d56: !<reference> 5fdd2ad5-ffda-4186-80f9-9bb47a1d0587
+    5f44a8939ba7bade: !<reference> c414be5e-f4c4-4678-a102-bbe12e0900d5
+    620100e52b441a7d: !<reference> 97dfb05e-55da-4b94-8ccf-1aa30f4bdbc5
+    649784a2da89e102: !<reference> 4d537ec5-5a8b-491c-97cc-569a84f9415e
+    6505511abb14dd07: !<reference> 733264b1-ae51-4511-b87a-2407c9636b88
+    6714d7be881a5b0f: !<reference> 2d9ba378-6c5d-482f-9d0b-b5a9eb70be07
+    672daadef10caba4: !<reference> 36bdf1d9-2718-4328-9889-5e765e5eba73
+    6980ca6f0461989c: !<reference> 9cfb8e2b-fbb0-4f2d-8b18-9dce8b1641d0
+    6b471e03dff50ff1: !<reference> e607e480-0e86-42ce-9bfa-e5c3b8b23291
+    6de6c7244a3f2c12: !<reference> faaea62d-cb82-4424-87e7-aa3cb7345581
+    6faafe7f181c4dca: !<reference> f5cf209b-d444-42fc-9c27-1ae7b84a4ee7
+    70fe4c9f3ea80530: !<reference> ec305ad6-2de4-4563-8de4-7d9cadcd0a65
+    71439583f67d4219: !<reference> 5796fa62-780f-49e1-808c-fbce0d63a5ac
+    7145ad10f61525ee: !<reference> a72d78cf-d56e-46c7-bd81-1dcd7dbbc1b1
+    727240ea9a471ed8: !<reference> 7c1e565d-7af2-4e42-a57d-0e6887c499ff
+    7555ed0ede2b4054: !<reference> ef07ffd3-d170-4742-a01c-3ba43362d8ba
+    75ec1149c9a9d152: !<reference> 3860b70d-70a2-4e7e-9e4c-b6c261af2c81
+    76a6ecb1161bc07a: !<reference> be6c5e4e-5564-4ed8-b503-8b5852315f8e
+    77a47e6abf01f922: !<reference> 9e2bd8ae-cf4b-4321-8bda-12466689d3ab
+    77df6dfa286e91c7: !<reference> ed561981-6b31-4436-9f1a-d2dad69bb814
+    7aa35065df3e9dfe: !<reference> 4a6a8371-5fdf-4441-800e-25e78bbb8b98
+    7bfcc8cc8ea011c2: !<reference> a589f50a-9054-4a15-977e-00e39ed8eae1
+    7d82a0012fafb2bc: !<reference> 6ecbdd18-6a2e-45af-97c2-22a067b440b0
+    80dfdbfcb8f3718e: !<reference> 9b342563-64c0-474c-988c-8a9f8188a5ac
+    812e3ec11128b12a: !<reference> 5021996a-c3e3-44af-8519-313bdbc94a98
+    815f03413c30b46d: !<reference> 9ea1e0a6-7bad-47b8-9dd6-7a9ab45b0550
+    82408733a0a2e54e: !<reference> 355dbb79-7e72-42ea-bed9-bd91d8021b76
+    83eb83e89e026c81: !<reference> aa62a713-933b-4629-ac24-ae72feb14a2d
+    84b472d6f87eea19: !<reference> 120a3d0a-a7a7-4544-90c4-95316cde08b5
+    8519d5cac95888d6: !<reference> 55e35551-8f4b-4167-94df-50de1180f3ff
+    854cd486a0f607fb: !<reference> 393cfbbc-f4f9-478e-8765-f13481e5978e
+    85f5eceb52c6d79e: !<reference> d8b2a32f-d505-45ef-9491-c2fdf1d64f97
+    8766688c7299eda0: !<reference> 1ca1ebbd-e356-4d38-9414-f3aa3b81d3ce
+    88600bf578b773dc: !<reference> 141a3feb-9b28-4df4-ad59-3db5d1fe9ed1
+    88aa176f9f012684: !<reference> b4f57b92-82bd-45ad-b956-32044617c0e8
+    88ab437fd121cc69: !<reference> 42514234-e8c7-40bb-9bdc-6f6d234178a3
+    88b237977571435a: !<reference> b2b13684-11ec-4d03-8bf3-a146e32e8c6e
+    89998cd9228f070a: !<reference> 36d4bd97-e8dc-44aa-b31f-0c620f8150e1
+    8a1487bd433036cd: !<reference> b094ff6e-6b64-45bc-aea6-94045ed093c9
+    8c2c6f3cf8d060fd: !<reference> f898d7da-9203-48a8-b6e7-2a877a164250
+    90f2310c7df32375: !<reference> 9e0295f8-02a5-4190-9ace-12ea6a548376
+    9345c2b3a6daf742: !<reference> 24c3f297-9072-4d3b-a474-06cc4acd6453
+    97b3973b0cf4ab4a: !<reference> 19a21b7e-53e0-4231-9ae6-afdb54a5b420
+    994a9a1c88f21576: !<reference> fd4f4df0-5575-40ad-90c8-745f7ad53e54
+    99f512b1acd2295c: !<reference> b30779c9-20d6-4564-b52c-f0a0c600def0
+    9ab18efc8963afc5: !<reference> 4f8d06fd-a222-465c-ad51-c62064fc0236
+    9ab78efb2e297769: !<reference> 07df39b1-b1a9-4d49-ab86-55de4c1d1374
+    9b30aed37cca3e5c: !<reference> 237a00db-5977-486d-add9-0dfb46c1d7c0
+    Materials/arcFill: !<reference> ab4527eb-6957-40f5-bd3b-73b1f349b480
+    Materials/arcFill|arcFill|GraphPassInfo: !<reference> ad819af7-d56c-448a-94a2-17a8d751249d
+    Materials/arcTrack: !<reference> 0d80f927-9058-464a-8058-854ec0ed06a3
+    Materials/arcTrack|arcTrack|GraphPassInfo: !<reference> a51fa3aa-893a-4c5c-a4a9-7a2dacf0d287
+    Meshes/Seg00: !<reference> 36c3812c-bb43-4375-abcf-d40047b73518
+    Meshes/Seg01: !<reference> 50350353-249b-458e-bb55-9c11b8ed2b05
+    Meshes/Seg02: !<reference> 1b25ab7d-3384-4c21-a877-64db243b79c9
+    Meshes/Seg03: !<reference> adb81f1d-f05b-4db4-a9c2-cbf7d2250dbd
+    Meshes/Seg04: !<reference> ba3bb3dd-3fd6-4061-a03c-5167ce2f13e5
+    Meshes/Seg05: !<reference> f5eef8e8-5791-4d20-b674-3b675e9fcd33
+    Meshes/Seg06: !<reference> e45e2a7e-c9eb-4ed6-a44f-ca4a0c7c9eaa
+    Meshes/Seg07: !<reference> c0d996ec-bc40-410c-ba84-8a3dc16b0f53
+    Meshes/Seg08: !<reference> c53f4471-520b-4a58-8dbd-a0486f48158c
+    Meshes/Seg09: !<reference> 850073dc-ca8e-431d-8826-190f0a96b69f
+    Meshes/Seg10: !<reference> e4d62096-8b88-4c3c-ba94-09a983ac6a46
+    Meshes/Seg11: !<reference> 875c0991-ecbd-451a-8111-fb5d20c3069b
+    Meshes/Seg12: !<reference> f1dd49d6-a33d-4882-a555-ebb0d0bb93a9
+    Meshes/Seg13: !<reference> c502366b-37af-4951-8e72-5a21c81f9c46
+    Meshes/Seg14: !<reference> 3919a548-6137-4e3a-b54b-ecacc478b14d
+    Meshes/Seg15: !<reference> 5c74be2c-6bfb-4577-b105-cc5740280713
+    Meshes/Seg16: !<reference> d0bb047d-bc33-493c-9dc5-f50b1deac1ad
+    Meshes/Seg17: !<reference> 37ef8ae8-b013-4bca-8ebc-57d6d4eaad56
+    Meshes/Seg18: !<reference> bace654f-11bc-4b2f-a88c-2006f04bc740
+    Meshes/Seg19: !<reference> ad6ffdb1-e702-4063-8c1d-e90f67441aa2
+    Meshes/Seg20: !<reference> 2693e547-70c9-4227-a3e9-932ca5ce2752
+    Meshes/Seg21: !<reference> 3076715c-a297-49b2-aacd-2530bdf01ec5
+    Meshes/Seg22: !<reference> 9f67b6c1-bdb1-4d14-9bbb-246e1d658652
+    Meshes/Seg23: !<reference> 5b40f65e-f045-41e4-b140-45d2959354cd
+    Meshes/Seg24: !<reference> b96ea8a0-7d96-43ae-ab66-07fb962e7066
+    Meshes/Seg25: !<reference> bd5dbebc-659f-4653-bb26-9b4480ebad40
+    Meshes/Seg26: !<reference> b4f64588-345c-499a-b775-663434d7a75d
+    Meshes/Seg27: !<reference> 3bd2e3c0-882c-4071-858b-73ae13a3b908
+    Meshes/Seg28: !<reference> f2d8f03c-333a-41b2-b0d0-482d489e8def
+    Meshes/Seg29: !<reference> c99d920e-5891-4915-86c8-4e2bc2ccb00b
+    Meshes/Seg30: !<reference> b9115538-71d9-46a9-b277-bcdbd6bc6a68
+    Meshes/Seg31: !<reference> 1ad9ffad-0b80-4b58-9409-8af52fc3a8ab
+    Meshes/Seg32: !<reference> d33d2d9a-3c84-48e5-b60c-c398709a3924
+    Meshes/Seg33: !<reference> b9cc8593-4db6-4b77-9edf-0af68d1a8e17
+    Meshes/Seg34: !<reference> 56bc2069-f6ed-415e-ac1b-3e129d461ad7
+    Meshes/Seg35: !<reference> eded955b-07b5-4336-8a1f-fb2132793f4f
+    Meshes/Seg36: !<reference> af266531-e89e-45f7-ab4d-7281f18ca74d
+    Meshes/Seg37: !<reference> 4fa86984-2736-42d3-852a-229131394145
+    Meshes/Seg38: !<reference> f9cb665a-fa25-4b7d-96fe-631d7a841967
+    Meshes/Seg39: !<reference> ad123b1a-2a42-4fa5-ad8b-cc7bdc85a6da
+    Meshes/Seg40: !<reference> 53918077-f9e6-414b-b044-c8aa4051acc7
+    Meshes/Seg41: !<reference> d71d461f-eea2-4014-a39d-f9cde7a94a50
+    Meshes/Seg42: !<reference> 553982c6-62de-4906-965d-8732c59bca0b
+    Meshes/Seg43: !<reference> 63e3f755-5d00-44a4-b2fe-2196e9f46e49
+    Meshes/Seg44: !<reference> 168987a9-2c6e-46a8-8583-20c30aafc3b1
+    Meshes/Seg45: !<reference> 39a9cfee-3b6b-4f38-bc29-e06d585bb4ab
+    Meshes/Seg46: !<reference> 198d27e0-69ae-46d9-ac4d-2a4ae0899f14
+    Meshes/Seg47: !<reference> 0e053b6d-3e04-4301-98d4-3f680daceb16
+    Meshes/Seg48: !<reference> 54635fc9-1ba0-4a10-be13-5b8e27378fbe
+    Meshes/Seg49: !<reference> 8533e6cd-d286-436d-9464-03bb3152a5df
+    Meshes/Seg50: !<reference> bed2e7f0-2705-45fc-9b83-9334d5d8cc6c
+    Meshes/Seg51: !<reference> 19e1bca8-5482-40fa-be10-67c7a53583be
+    Meshes/Seg52: !<reference> c0cfc24a-1f3d-48d2-9032-e93f24fff63e
+    Meshes/Seg53: !<reference> b1f82079-1ef0-435a-ae54-1d14401f0919
+    Meshes/Seg54: !<reference> 849bd828-3975-4d51-b4e3-1f6ae5d3e862
+    Meshes/Seg55: !<reference> 2f6b2a8b-0bfa-424c-8df5-5ac6ce2d2106
+    Meshes/Seg56: !<reference> de00ca2f-1632-4add-b456-d071df453be8
+    Meshes/Seg57: !<reference> fdd9efdd-8af3-46f3-8e66-cf3b305cc635
+    Meshes/Seg58: !<reference> a49a4197-fbf4-4fdb-a594-a273fc90f866
+    Meshes/Seg59: !<reference> ea57bf36-1f06-4bae-a313-6f09662fd3fa
+    Meshes/Seg60: !<reference> 73b47d7c-fb76-4990-93bd-803269c331bb
+    Meshes/Seg61: !<reference> 6784efa9-88eb-4aed-b742-439605445d16
+    Meshes/Seg62: !<reference> 1dc8fb87-63bc-47b0-83db-1ced9a5ae5d2
+    Meshes/Seg63: !<reference> 82b9702d-fb6f-465d-a31d-1d771fe25714
+    Meshes/Seg64: !<reference> 72a7062e-b5d6-4949-9495-7820312e994b
+    Meshes/Seg65: !<reference> 043ecbc3-d0b0-4ebf-81f4-d3824c533642
+    Meshes/Seg66: !<reference> 66d0a969-1857-4243-8a59-1bd689dc1c91
+    Meshes/Seg67: !<reference> a98d476f-81da-4d16-af96-768049d8f84a
+    Meshes/Seg68: !<reference> 247ebadb-16cb-4ed5-b22f-0be43c73fca0
+    Meshes/Seg69: !<reference> 0c9d3887-5eb9-4600-a363-9a705f079009
+    Meshes/Seg70: !<reference> 6711b96f-dee1-400c-8d24-aaf79f1ed2be
+    Meshes/Seg71: !<reference> b56819eb-a5ba-4927-94a9-41703046e55b
+    Meshes/Seg72: !<reference> 9a588841-b298-44a7-abcd-5053a284d1da
+    Meshes/Seg73: !<reference> ddc15646-73d5-47bb-9b28-3f4cd9cb72c7
+    Meshes/Seg74: !<reference> 12792805-431c-4819-9f5c-07333b7e56a4
+    Meshes/Seg75: !<reference> b2025864-103e-4bf8-924d-e4fa0c3642da
+    Meshes/Seg76: !<reference> 3e38432f-d094-4ca8-95ec-e8e58cec67fb
+    Meshes/Seg77: !<reference> a06fd1d4-d91c-433d-bffa-d055c20f1795
+    Meshes/Seg78: !<reference> ba78310d-7d09-40bc-8a33-643793279a33
+    Meshes/Seg79: !<reference> 32e4c36b-5c82-4d95-87ff-5529f1c3cae3
+    Meshes/Seg80: !<reference> 9d25166e-8f73-4723-80e5-981cd54062c0
+    Meshes/Seg81: !<reference> 43f8a252-7cd4-407d-a350-fe37a2fe0256
+    Meshes/Seg82: !<reference> 7f66a307-cce6-4c70-87a6-e79c7a2396b8
+    Meshes/Seg83: !<reference> 867717a8-a52e-49e2-839f-19624821d12c
+    Meshes/Seg84: !<reference> 0443caaf-5610-4861-96d3-80d7fe6b7493
+    Meshes/Seg85: !<reference> 177dd4e1-f1d0-4d3c-86c1-1431d6f2491d
+    Meshes/Seg86: !<reference> a3cac7a5-f268-417f-8b60-f4637522a8d2
+    Meshes/Seg87: !<reference> 83055fbe-6365-40e6-a4f1-eeb5ec214aa9
+    Meshes/Seg88: !<reference> be3e46a1-9810-442c-91c9-b671395b715b
+    Meshes/Seg89: !<reference> c2081c11-7aca-40bf-ab3a-f16a4b43aba8
+    Meshes/Seg90: !<reference> e5977531-b911-4e06-bc1f-f465e72fa53f
+    Meshes/Seg91: !<reference> 491f384f-29ab-4d1a-ac80-7ddf82fd2317
+    Meshes/Seg92: !<reference> aa0135f3-0f20-4975-8ca0-16c0a8a36d46
+    Meshes/Seg93: !<reference> ca9338c1-c406-48fa-9f9e-53cdc34f9dba
+    Meshes/Seg94: !<reference> e3d56308-f120-4363-bd16-b96cd12ebc56
+    Meshes/Seg95: !<reference> 720620f1-5c6f-45dd-8135-ac63dfb3861a
+    Meshes/Track: !<reference> af9e007f-8051-4d05-aa67-3d9a861d3ec9
+    Scene: !<reference> 50d1ebfe-f113-4d1f-97d9-cd737a014b08
+    a021a115a41ca37f: !<reference> 16a94656-e256-4a16-9853-437fdeb68153
+    a028a2809e5aeb85: !<reference> 6ca10f48-c6da-4b14-83c5-6557a577bf28
+    a02ef5fe24918d03: !<reference> 89b92944-e945-40d2-9768-57f2c11e27bd
+    a12b3cd33529f223: !<reference> 90e283dc-1071-40a1-aa13-b14cff86219d
+    a4885ba6af3b7836: !<reference> dc0ad61b-1c43-4190-b477-c9f015717760
+    a6849cd823c99d86: !<reference> ded2cbbb-1b1f-4353-924e-414b46948110
+    a68ab73f9aab151b: !<reference> da2f5463-3bdf-4018-99c7-4d0660423bf5
+    a71db0babdb5b5fd: !<reference> cb335981-044a-4693-b6a9-ebf429331d9c
+    a9cd7243b6563b0a: !<reference> 170b5ba3-e155-41f6-a309-6aa7c9039c6c
+    aa1865cf33b93b9c: !<reference> 0042f04e-67e5-43fd-baec-45b9e2a7d9de
+    ab2831c62859028b: !<reference> 44841216-c399-4d2b-821a-308c0a72becf
+    ab923cefcce48f74: !<reference> f4f8d894-5f6a-452e-acc9-5104bdcd3cb0
+    abb97ca62a0cd7fd: !<reference> 675e0540-f7c0-4cee-8f76-371c4ecc331b
+    ac4c4fbcd35d5ecf: !<reference> b711f92b-9023-4592-8235-dae51b9c54b1
+    ac9e2f62221b9998: !<reference> 90aa6eb4-a478-479a-a1d6-00328d815ba5
+    ae571e3ca136a334: !<reference> cb92f205-20ae-4da8-b86d-a91b430a791c
+    b1ffc47643c99835: !<reference> 91f1a205-c269-4a6e-847b-1423304f1d2f
+    b3ef75ffb3160344: !<reference> cdc3a878-234e-4d69-8b79-985d278363fa
+    b52c9e1b9f1a9807: !<reference> aa8eb8c8-a645-4f51-b5f3-fd5c132dee63
+    b72cf1823ab9e983: !<reference> c0868be7-3db6-4362-b820-5dc9dc06b072
+    b77e5e6aaa58ca88: !<reference> 9421cd33-4b3c-459c-995a-e81417b52e61
+    b80d22f8c67d1878: !<reference> 096c28fe-5c41-4ab2-bd63-7ce3d2e10de3
+    b8f4871a71b0e854: !<reference> 81006ebf-4854-4613-b07b-4943e7c31edd
+    b9ba7b03976dfbfc: !<reference> 41d38139-c721-456d-b567-a7618792614a
+    bb8f4970d40ede8a: !<reference> 1d580aed-743e-41bf-96ca-d76666bebcef
+    bb948852e4fe9341: !<reference> 7fe7a715-e061-4125-87fc-b15be3e46b86
+    bcb99eb35643baca: !<reference> d7ec4136-95e6-4f04-8a5c-a17e25b4b8c6
+    c00db5d372df1e00: !<reference> 19364efb-59b0-4789-a731-1fe245a09ffa
+    c0c6c5f7a6a4d427: !<reference> 50c12d40-65f7-4943-9ba4-dedd2c10a3fb
+    c0f7108e49c32406: !<reference> f06e4b7c-95f1-4429-9d35-ee8f08575ac9
+    c16eb4cf0f1d5999: !<reference> 5137aee2-61af-4997-a2f6-c23f6b028696
+    c3216890dfbdbc73: !<reference> 4a5c2c24-e23d-4d24-ac8c-1b72544f5754
+    c3612b6a5e619536: !<reference> c73ee836-7f20-4327-80f6-4b1b29221835
+    c5f805e839ceb413: !<reference> 51ac9b81-8896-44b9-a47b-0087fe4ff9eb
+    c65462b857970dea: !<reference> 97c70743-bdf1-4af0-8a34-ffa978a7d9cb
+    c799936270e8732c: !<reference> 19216e7e-8b7a-4c3c-9afb-ca8c49a687d6
+    c830c9a212a5b368: !<reference> 452474b4-2bdd-4b93-8b4c-165ccc91dea0
+    c8e396bae82092a5: !<reference> 513b2c94-4abd-4031-9739-d7bd159b9a67
+    c93e258aedbc0e46: !<reference> f7f9657d-1b47-4cb4-8441-b1be2bc4114d
+    c99baf9d526b2382: !<reference> 6131cd51-24c8-460f-9404-de1f7e8af8c6
+    ca2b8a87a37ffb17: !<reference> 139d8ff3-4b44-482e-865b-46edba3a190f
+    cfb0ac1e13748678: !<reference> c1541755-d150-430d-80e2-61d608606727
+    d0d6a88478d3ecc7: !<reference> 93e520bf-7133-4122-bf86-0a3b7fd8610e
+    d33b409c87560484: !<reference> 609ece1c-2492-4333-925e-a0bf4c665f0f
+    d400af12d6f63ef2: !<reference> eb5dc863-4d69-4752-a77a-fe06f2c44705
+    d4887918330f31da: !<reference> 788aafd6-d489-456d-a455-66422a720fa6
+    d4f934244895f853: !<reference> a6ede547-cec0-403c-9338-dff6069fb7dd
+    d5041f38b747efaf: !<reference> e303a841-2a53-4390-a11c-2add7546b882
+    d87b9f63e9a8b80b: !<reference> d693e62c-ac77-47be-b850-2514f3ba4f80
+    d92cc76c3afbdd1b: !<reference> 8fdf2b13-253a-4ece-8370-3656ac4d5386
+    db6a1b1a64a6a827: !<reference> 0574a7fb-b229-4d59-9ace-e804c4ce4936
+    dd09e4c4b14faf24: !<reference> 2c43b4a7-51dd-4250-abd6-7c047420c2bd
+    e111d3d7169216e3: !<reference> 65050d93-b6d0-4cce-b037-e1963365abea
+    e2fb47dde543dec2: !<reference> 9930160e-bc35-48df-a4af-4bc0ce6481a5
+    e33b11e080319b09: !<reference> 41fb6d06-3a26-46ef-b7f6-7006f47317d2
+    e43d5f93e9588799: !<reference> 1cb284c9-f47d-4495-bc0a-c2c52a50a818
+    e54712909735f59b: !<reference> 88d78fc6-1e7b-45c1-bf21-724b7b1aaec0
+    e58547b9844e8c97: !<reference> 640e227e-c021-4b32-994a-82ea83fb05bc
+    e9aa8726f09d08ff: !<reference> c04a4fdb-9f48-4441-af86-010ab8054da1
+    ea01ac6be6097d39: !<reference> 82bf4ad1-a2b9-4804-8838-22e2f8882a6a
+    ea79cb13913cd95f: !<reference> 315762c9-a603-44ab-8b2b-1f9d18240e61
+    ebaadadbc2318f2f: !<reference> b26b3311-effc-40aa-a4d4-59e5cf200b53
+    f2bb087fa10b8fd2: !<reference> 1fe634ee-d94f-40f5-a831-b9e09d7dce9b
+    f7832430f3619175: !<reference> ae57c0b7-feff-4d79-87df-a6df26a7ccd7
+    f85e8e62878d2493: !<reference> 50d87272-5d37-4288-a6db-fd1848c2a89d
+    feeaae678b597c16: !<reference> 32470fa6-e7aa-4edb-939e-ff3f59c6f74c
+    fef7b7e37e42bf68: !<reference> c4eef860-33b9-42bc-965c-99f8456e721e
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 50d1ebfe-f113-4d1f-97d9-cd737a014b08
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> ee8941f4-7bf1-4d14-b420-df8d659c413f
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/2438ac3f-dd63-4f4d-6dfa-ef0c938aeab3>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e744e756-4bde-4e89-7192-24bcb98b2457
+- !<SceneObject/42514234-e8c7-40bb-6423-9092dcbe875c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f898d7da-9203-48a8-4918-d57885e9bdaf
+  Components:
+    []
+- !<SceneObject/73b53796-a5c1-40f2-4c7d-742fbe83a0dd>
+  PrefabRemaps:
+    []
+  Name: TimeArc
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 42514234-e8c7-40bb-6423-9092dcbe875c
+  Components:
+    []
+- !<RenderMeshVisual/e744e756-4bde-4e89-7192-24bcb98b2457>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    []
+  Mesh: !<reference> 9bc7372a-a411-45f7-b5cd-fe31f7337774
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/ee8941f4-7bf1-4d14-b420-df8d659c413f>
+  Prototype: !<ObjectOwner/0716e38b-59c9-4777-86f7-748f30497610>
+    PackagePath: ""
+    objects:
+      - !<own> 73b53796-a5c1-40f2-4c7d-742fbe83a0dd
+- !<SceneObject/f898d7da-9203-48a8-4918-d57885e9bdaf>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2438ac3f-dd63-4f4d-6dfa-ef0c938aeab3
+  Components:
+    []
