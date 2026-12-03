@@ -42,4 +42,4 @@ I made the project from the SPECS Base Template in Lens Studio 5.25.1. I planned
 ## Links
 
 - Repository: https://github.com/saintzak/pourpath-specs-lens
-- Video: https://www.youtube.com/watch?v=DFkhyvPDdkY
+- Video: https://youtu.be/si87H7V_y3o
