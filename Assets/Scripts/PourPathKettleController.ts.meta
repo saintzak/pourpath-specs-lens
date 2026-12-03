@@ -29,12 +29,24 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
+    bedLocalYcm: false
     debugColliders: false
     hitCenterCm: false
     hitSizeCm: false
     hoverScale: false
     kettleVisual: false
+    liftAtMaxTiltCm: false
+    liftAtMinTiltCm: false
+    liftInRate: false
+    liftOutRate: false
     maxTiltDeg: false
+    minPourTiltDeg: false
+    pourSlideCm: false
+    slideInRate: false
+    slideOutRate: false
+    spoutTipCm: false
+    streamMinWidthRatio: false
+    streamVisual: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -45,7 +57,19 @@
     []
   DefaultScriptInputs:
     - kettleVisual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      spoutTipCm: !<Vec3> {x: -11.600000, y: 14.300000, z: 0.000000}
+      streamVisual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      streamMinWidthRatio: 0.350000
+      minPourTiltDeg: !<float> 15.000000
       maxTiltDeg: !<float> 28.000000
+      liftAtMinTiltCm: 6.400000
+      liftAtMaxTiltCm: !<float> 5.000000
+      pourSlideCm: !<Vec3> {x: -2.500000, y: 0.000000, z: 4.000000}
+      liftInRate: !<float> 16.000000
+      liftOutRate: !<float> 4.000000
+      slideInRate: !<float> 7.000000
+      slideOutRate: !<float> 12.000000
+      bedLocalYcm: 11.950000
       hoverScale: 1.050000
       hitSizeCm: !<Vec3> {x: 22.000000, y: 20.000000, z: 10.000000}
       hitCenterCm: !<Vec3> {x: -0.900000, y: 10.000000, z: 0.000000}
@@ -55,7 +79,19 @@
       {}
   InputLines:
     - // @input SceneObject kettleVisual
-    - // @input float maxTiltDeg = 28
+    - "// @input vec3 spoutTipCm = {-11.6,14.3,0}"
+    - // @input SceneObject streamVisual
+    - // @input float streamMinWidthRatio = 0.35
+    - // @input float minPourTiltDeg = 18
+    - // @input float maxTiltDeg = 25
+    - // @input float liftAtMinTiltCm = 6.4
+    - // @input float liftAtMaxTiltCm = 5
+    - "// @input vec3 pourSlideCm = {-2.5,0,4}"
+    - // @input float liftInRate = 16
+    - // @input float liftOutRate = 4
+    - // @input float slideInRate = 7
+    - // @input float slideOutRate = 12
+    - // @input float bedLocalYcm = 11.95
     - // @input float hoverScale = 1.05
     - "// @input vec3 hitSizeCm = {22,20,10}"
     - "// @input vec3 hitCenterCm = {-0.9,10,0}"
