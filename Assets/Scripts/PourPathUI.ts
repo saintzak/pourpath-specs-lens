@@ -18,7 +18,8 @@ const AMBER = new vec4(1.0, 0.588, 0.118, 1.0) // RGB 255,150,30 (matches the ri
 const DONE_BACKING = new vec4(0.16, 0.1, 0.06, 0.92)
 
 // Round 3: button labels 1.3x larger, so the buttons are slightly wider (row stays under 35 cm).
-const BUTTON_SIZE = new vec3(11, 3.9, 1)
+// Round 4: the row now sits near the counter edge (closer to the user), so it must fit the narrower view there.
+const BUTTON_SIZE = new vec3(9.4, 3.1, 1)
 const DEPTH_LIFT = 0.1
 
 function formatClock(totalSeconds: number): string {
@@ -229,7 +230,7 @@ export class PourPathUI extends BaseScriptComponent {
     this.showMeContent = this.showMeButtonRoot.getComponent(ElementContent.getTypeName()) as ElementContent
 
     this.buildReadout()
-    this.phaseContent = this.createLabel(this.phaseLabelRoot, "", 11.2, 3.5, 42, WARM_WHITE)
+    this.phaseContent = this.createLabel(this.phaseLabelRoot, "", 11.2, 4.6, 62, WARM_WHITE) // Round 4: 42 -> 62 pt
     // Round 3: Slow cue 1.6x larger (44 -> 70), box scaled to match.
     this.slowContent = this.createLabel(this.slowCueRoot, "Slow", 9.6, 4.0, 70, AMBER)
     this.buildDoneCard(doneIcon)
@@ -299,19 +300,20 @@ export class PourPathUI extends BaseScriptComponent {
     const root = this.weightReadoutRoot
     const row = root.createComponent(FlexLayout.getTypeName()) as FlexLayout
     row.direction = FlexDirection.Row
-    row.width = 17.5
-    row.height = 5.6
+    row.width = 16.4
+    row.height = 7.4
     row.justifyContent = FlexJustify.Center
     row.alignItems = FlexAlign.Center
     row.columnGap = 0.5
 
     // Round 2: current grams 1.6x larger (48 -> 77), target 1.4x larger (28 -> 39).
-    const cur = this.makeFlexChild(root, "CurrentGrams", 9.6, 5.6)
-    this.currentContent = this.createLabel(cur, "0 g", 9.6, 5.6, 77, WARM_WHITE)
+    // Round 4: grams 104 pt, target 60 pt (58% of the grams size), both full-opacity warm white.
+    const cur = this.makeFlexChild(root, "CurrentGrams", 9, 7.4)
+    this.currentContent = this.createLabel(cur, "0 g", 9, 7.4, 104, WARM_WHITE)
     // Wide enough for "/ 300 g" on one line (3 digits at size 28).
-    const tgt = this.makeFlexChild(root, "TargetGrams", 7, 5.6)
-    this.targetContent = this.createLabel(tgt, "/ 0 g", 7, 5.6, 39, WARM_WHITE)
-    this.targetContent.opacity = 0.8
+    const tgt = this.makeFlexChild(root, "TargetGrams", 7, 7.4)
+    this.targetContent = this.createLabel(tgt, "/ 0 g", 7, 7.4, 60, WARM_WHITE)
+    this.targetContent.opacity = 1.0
     row.refreshChildren()
   }
 

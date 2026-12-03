@@ -32,7 +32,7 @@ Too fast means more than 5 g above the target curve for over 1 second (pouring d
 
 1. Install Lens Studio 5.25 or newer.
 2. Open `specs-lens.esproj`.
-3. Press Preview. A mouse click acts as a pinch.
+3. Press Preview. A mouse click acts as a pinch. The screenshots and the demo video use Lens Studio's built-in "Evening Room" Preview environment, which is an editor setting and not saved in the project. Pick it in the Preview panel to match them; the default environment is a bright outdoor plaza.
 4. Click **Start**, then hold the mouse on the kettle to pour, or click **Show me**.
 
 Lens Studio regenerates `Cache/`, `Support/` and `Workspaces/` on first open, so they are not in this repository.
